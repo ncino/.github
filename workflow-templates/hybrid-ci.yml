@@ -209,7 +209,7 @@ jobs:
       #######################################################
       - name: 🧹 Post Build Cleanup 🧹
         if: always()
-        uses: ncino/action-org-setup/org-cleanup-action@v5
+        uses: ncino/action-org-setup/org-cleanup-action@v7
         with:
           orgfarm-api-url: ${{ vars.ORGFARM_API_URL }}
           orgfarm-api-key: '${{ secrets.ORG_FARM_API_KEY }}'
